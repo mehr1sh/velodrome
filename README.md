@@ -2,6 +2,8 @@
 
 A modular 3D OpenGL simulation featuring a hierarchical car model, procedural environments, and cinematic camera systems.
 
+![Demo](demo.gif)
+
 ## Build Instructions
 
 ```bash
