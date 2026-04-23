@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.a
+*.so
+scene_sim
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+*.swp
+build/
+*.o
+*.a
+scene_sim
